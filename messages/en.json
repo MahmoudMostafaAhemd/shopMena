@@ -1,0 +1,404 @@
+{
+  "nav": {
+    "home": "Home",
+    "explore": "Explore",
+    "login": "Sign In",
+    "signup": "Get Started",
+    "dashboard": "Dashboard",
+    "storefront": "My Storefront",
+    "links": "My Links",
+    "opportunities": "Opportunities",
+    "analytics": "Analytics",
+    "earnings": "Earnings",
+    "settings": "Settings",
+    "logout": "Sign Out"
+  },
+  "landing": {
+    "hero": {
+      "badge": "Creator Commerce for MENA",
+      "headline": "Turn Your Influence Into Income",
+      "headlineSub": "Across the MENA Region",
+      "description": "ShopMena connects creators with brands to power affiliate commerce. Share products you love, earn commissions on every sale, and grow your business.",
+      "cta_creator": "Start as Creator",
+      "cta_brand": "Join as Brand",
+      "stats": {
+        "creators": "Creators",
+        "brands": "Brands",
+        "countries": "Countries"
+      }
+    },
+    "features": {
+      "title": "Everything You Need to Succeed",
+      "subtitle": "Built specifically for MENA creators and brands",
+      "items": {
+        "storefront": {
+          "title": "Beautiful Storefronts",
+          "description": "Create a stunning product showcase page that reflects your personal brand. Share it anywhere."
+        },
+        "geo": {
+          "title": "Smart Geo-Routing",
+          "description": "Automatically route followers to the right regional store — Saudi, UAE, Egypt, and more."
+        },
+        "analytics": {
+          "title": "Real-Time Analytics",
+          "description": "Track clicks, conversions, and earnings with detailed dashboards in Arabic and English."
+        },
+        "payments": {
+          "title": "Local Payouts",
+          "description": "Get paid via Fawry, STC Pay, Payoneer, or bank transfer. In your local currency."
+        },
+        "rtl": {
+          "title": "Arabic-First Design",
+          "description": "Every page, chart, and form works perfectly in Arabic with RTL layout support."
+        },
+        "brands": {
+          "title": "Brand Partnerships",
+          "description": "Discover exclusive brand programs, apply to join, and get approved directly on the platform."
+        }
+      }
+    },
+    "howItWorks": {
+      "title": "How It Works",
+      "subtitle": "Start earning in three simple steps",
+      "steps": {
+        "1": {
+          "title": "Sign Up & Customize",
+          "description": "Create your profile, set your handle, and customize your storefront."
+        },
+        "2": {
+          "title": "Add Products & Links",
+          "description": "Add products you love. Generate your unique affiliate links with one click."
+        },
+        "3": {
+          "title": "Share & Earn",
+          "description": "Share your storefront. Earn commissions every time someone buys through your link."
+        }
+      }
+    },
+    "cta": {
+      "title": "Ready to Start Earning?",
+      "description": "Join thousands of MENA creators already earning with ShopMena.",
+      "creator": "I'm a Creator",
+      "brand": "I'm a Brand"
+    },
+    "storefrontPreview": {
+      "badge": "Live Preview",
+      "title": "Your Storefront, Your Brand",
+      "description": "A beautiful, customizable storefront that reflects your personal aesthetic. Add products, organize collections, and share with your audience in seconds.",
+      "cta": "Create Your Storefront",
+      "handle": "@sarah.style",
+      "followers": "128K Followers",
+      "products": {
+        "1": { "name": "Linen Co-ord Set", "price": "SAR 240" },
+        "2": { "name": "Gold Hoop Earrings", "price": "AED 85" },
+        "3": { "name": "Silk Midi Dress", "price": "SAR 380" },
+        "4": { "name": "Leather Mini Bag", "price": "AED 320" }
+      }
+    },
+    "faq": {
+      "badge": "FAQ",
+      "title": "Questions? We've got answers.",
+      "creators": {
+        "tab": "For Creators",
+        "1": {
+          "q": "How much does it cost to join?",
+          "a": "ShopMena is completely free for creators. There are no setup fees, monthly charges, or hidden costs. You only pay when you earn — we take a small platform fee on successful commissions."
+        },
+        "2": {
+          "q": "How do I earn money?",
+          "a": "You earn a commission on every sale made through your unique affiliate links. Commission rates are set by each brand and typically range from 5% to 20% per sale."
+        },
+        "3": {
+          "q": "Which countries are supported?",
+          "a": "We currently support Saudi Arabia, UAE, Kuwait, Qatar, Bahrain, Oman, Egypt, Jordan, Lebanon, and Morocco — with more countries coming soon."
+        },
+        "4": {
+          "q": "When and how do I get paid?",
+          "a": "Payouts are processed monthly via your preferred method — STC Pay, Fawry, Payoneer, or bank transfer — once you reach the minimum payout threshold of SAR 200."
+        },
+        "5": {
+          "q": "Can I link products from any store?",
+          "a": "Yes! You can create affiliate links for any product URL. For stores with active brand programs on ShopMena, you'll earn the brand's commission rate automatically."
+        }
+      },
+      "brands": {
+        "tab": "For Brands",
+        "1": {
+          "q": "How do I launch an affiliate program?",
+          "a": "Sign up as a brand, create your affiliate program, set your commission rate and cookie window. Creators can discover and apply to your program within minutes."
+        },
+        "2": {
+          "q": "How are commissions tracked?",
+          "a": "Every click and conversion is tracked via unique affiliate links and cookies. Our real-time dashboard shows performance by creator, product, and country."
+        },
+        "3": {
+          "q": "What kind of creators are on ShopMena?",
+          "a": "We have creators across fashion, beauty, lifestyle, food, travel, and tech — with audiences primarily in Saudi Arabia, UAE, and Egypt."
+        },
+        "4": {
+          "q": "Is there a minimum spend?",
+          "a": "No minimum budget. You only pay commissions on actual sales — making ShopMena a pure performance-based marketing channel with no upfront risk."
+        }
+      }
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Welcome Back",
+      "subtitle": "Sign in to your ShopMena account",
+      "email": "Email Address",
+      "password": "Password",
+      "submit": "Sign In",
+      "noAccount": "Don't have an account?",
+      "signup": "Sign up",
+      "forgotPassword": "Forgot password?"
+    },
+    "signup": {
+      "title": "Join ShopMena",
+      "subtitle": "Choose how you want to get started",
+      "creator": {
+        "title": "I'm a Creator",
+        "description": "Influencer, blogger, or content creator who wants to earn commissions"
+      },
+      "brand": {
+        "title": "I'm a Brand",
+        "description": "Business or brand that wants to work with MENA creators"
+      }
+    },
+    "creatorSignup": {
+      "title": "Create Creator Account",
+      "fullName": "Full Name",
+      "fullNameAr": "Full Name in Arabic",
+      "email": "Email Address",
+      "password": "Password",
+      "handle": "Your Handle (e.g. @yourname)",
+      "country": "Country",
+      "submit": "Create Account",
+      "hasAccount": "Already have an account?",
+      "login": "Sign in"
+    },
+    "brandSignup": {
+      "title": "Create Brand Account",
+      "brandName": "Brand Name",
+      "email": "Email Address",
+      "password": "Password",
+      "website": "Website URL",
+      "country": "Country",
+      "submit": "Create Brand Account",
+      "hasAccount": "Already have an account?",
+      "login": "Sign in"
+    },
+    "errors": {
+      "invalid_credentials": "Invalid email or password",
+      "email_taken": "This email is already registered",
+      "handle_taken": "This handle is already taken",
+      "weak_password": "Password must be at least 8 characters",
+      "generic": "Something went wrong. Please try again."
+    }
+  },
+  "dashboard": {
+    "overview": {
+      "title": "Dashboard",
+      "welcome": "Welcome back",
+      "totalEarnings": "Total Earnings",
+      "pendingEarnings": "Pending",
+      "totalClicks": "Total Clicks",
+      "conversions": "Conversions",
+      "recentActivity": "Recent Activity",
+      "noActivity": "No activity yet"
+    },
+    "storefront": {
+      "title": "My Storefront",
+      "publicUrl": "Public URL",
+      "editProfile": "Edit Profile",
+      "addProduct": "Add Product",
+      "collections": "Collections",
+      "newCollection": "New Collection",
+      "empty": "Your storefront is empty. Add some products to get started.",
+      "sections": {
+        "add": "Add Section",
+        "shelves": "Shelves",
+        "instagram": "Instagram",
+        "tiktok": "TikTok",
+        "youtube": "YouTube",
+        "fashion": "Fashion",
+        "custom": "Custom",
+        "oneShelvesOnly": "You can only have one Shelves section"
+      },
+      "shelves": {
+        "title": "Shelves",
+        "new": "New Shelf",
+        "namePlaceholder": "New shelf name...",
+        "empty": "No shelves yet",
+        "emptyDesc": "Add a shelf to organize your products",
+        "productCount": "{count} products",
+        "delete": "Delete Shelf",
+        "backToStorefront": "Back to Storefront"
+      },
+      "posts": {
+        "add": "Add Post",
+        "addInstagram": "Add Instagram Post",
+        "addTiktok": "Add TikTok Video",
+        "addYoutube": "Add YouTube Video",
+        "addManual": "Add Manual Post",
+        "urlInput": "Post URL",
+        "imageUpload": "Post Image",
+        "scraping": "Fetching thumbnail...",
+        "empty": "No posts yet",
+        "productCount": "{count} products"
+      },
+      "addProduct": "Add Product",
+      "pickExisting": "Pick from My Links",
+      "createNew": "New Link",
+      "searchLinks": "Search products...",
+      "noLinks": "No links found",
+      "adding": "Adding...",
+      "creating": "Creating..."
+    },
+    "links": {
+      "title": "My Links",
+      "create": "Create Link",
+      "totalClicks": "Total Clicks",
+      "copy": "Copy Link",
+      "copied": "Copied!",
+      "noLinks": "You haven't created any links yet.",
+      "createFirst": "Create your first link"
+    },
+    "linkCreate": {
+      "title": "Create Affiliate Link",
+      "productUrl": "Product URL",
+      "productTitle": "Product Title (optional)",
+      "imageUrl": "Product Image URL (optional)",
+      "geoRules": "Geo Rules (optional)",
+      "addGeoRule": "Add Country Rule",
+      "country": "Country",
+      "alternateUrl": "URL for this country",
+      "submit": "Generate Link",
+      "success": "Link created successfully!"
+    },
+    "opportunities": {
+      "title": "Brand Opportunities",
+      "subtitle": "Discover affiliate programs from top MENA brands",
+      "apply": "Apply",
+      "applied": "Applied",
+      "approved": "Approved",
+      "commission": "commission",
+      "cookieDays": "day cookie",
+      "noOpportunities": "No opportunities available right now. Check back soon!"
+    },
+    "analytics": {
+      "title": "Analytics",
+      "clicks": "Clicks",
+      "conversions": "Conversions",
+      "earnings": "Earnings",
+      "last7days": "Last 7 days",
+      "last30days": "Last 30 days",
+      "last90days": "Last 90 days",
+      "topLinks": "Top Links",
+      "clicksByDay": "Clicks by Day",
+      "conversionRate": "Conversion Rate"
+    },
+    "earnings": {
+      "title": "Earnings",
+      "totalEarned": "Total Earned",
+      "pending": "Pending",
+      "confirmed": "Confirmed",
+      "withdrawn": "Withdrawn",
+      "withdraw": "Withdraw",
+      "history": "Transaction History",
+      "noEarnings": "No earnings yet. Start sharing your links!"
+    },
+    "withdraw": {
+      "title": "Withdraw Earnings",
+      "amount": "Amount",
+      "method": "Payment Method",
+      "submit": "Request Withdrawal",
+      "success": "Withdrawal request submitted!",
+      "minAmount": "Minimum withdrawal: {amount}"
+    },
+    "settings": {
+      "title": "Settings",
+      "profile": "Profile",
+      "social": "Social Media",
+      "payments": "Payment Methods",
+      "saveChanges": "Save Changes",
+      "saved": "Changes saved!"
+    }
+  },
+  "storefront": {
+    "follow": "Follow",
+    "shareStorefront": "Share Storefront",
+    "viewAll": "View All",
+    "noProducts": "No products yet",
+    "shopNow": "Shop Now"
+  },
+  "brand": {
+    "dashboard": {
+      "title": "Brand Dashboard",
+      "activePrograms": "Active Programs",
+      "totalCreators": "Total Creators",
+      "totalClicks": "Total Clicks",
+      "totalConversions": "Conversions"
+    },
+    "programs": {
+      "title": "Affiliate Programs",
+      "create": "Create Program",
+      "active": "Active",
+      "paused": "Paused",
+      "commission": "Commission",
+      "creators": "Creators",
+      "noPrograms": "No programs yet. Create your first affiliate program."
+    },
+    "programCreate": {
+      "title": "Create Affiliate Program",
+      "name": "Program Name",
+      "nameAr": "Program Name in Arabic",
+      "description": "Description",
+      "commissionRate": "Commission Rate (%)",
+      "cookieDays": "Cookie Duration (days)",
+      "submit": "Create Program",
+      "success": "Program created successfully!"
+    },
+    "applications": {
+      "title": "Creator Applications",
+      "pending": "Pending",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "approve": "Approve",
+      "reject": "Reject",
+      "noApplications": "No pending applications"
+    }
+  },
+  "explore": {
+    "title": "Explore Storefronts",
+    "subtitle": "Discover products curated by top MENA creators",
+    "search": "Search creators...",
+    "featured": "Featured Creators",
+    "all": "All Creators",
+    "noResults": "No creators found"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Try Again",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "share": "Share",
+    "copy": "Copy",
+    "copied": "Copied!",
+    "or": "or",
+    "and": "and",
+    "yes": "Yes",
+    "no": "No",
+    "optional": "Optional"
+  }
+}
